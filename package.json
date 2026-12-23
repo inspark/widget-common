@@ -27,12 +27,12 @@
     "ng-inline-svg-2": "^20.0.1",
     "ngx-echarts": "^18.0.0",
     "primeicons": "^7.0.0",
-    "primeng": "^19.0.0",
+    "primeng": "^22.1.6",
     "rimraf": "^6.0.1",
     "zone.js": "~0.15.0"
   },
   "devDependencies": {
-    "@angular-devkit/build-angular": "^19.0.0",
+    "@angular-devkit/build-angular": "^22.3.2",
     "@angular-eslint/builder": "^19.0.0",
     "@angular-eslint/eslint-plugin": "^19.0.0",
     "@angular-eslint/eslint-plugin-template": "^19.0.0",
